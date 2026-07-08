@@ -13,6 +13,7 @@ import {
 import { baseURL } from "@/app/resources";
 import TableOfContents from "@/components/about/TableOfContents";
 import styles from "@/components/about/about.module.scss";
+import { TextScramble } from "@/components/ui/text-scramble";
 import { person, about, social, additionalExperience } from "@/app/resources/content";
 
 export async function generateMetadata() {
@@ -169,7 +170,9 @@ export default function About() {
               </Flex>
             )}
             <Heading className={styles.textAlign} variant="display-strong-xl">
-              {person.name}
+              <TextScramble as="span" duration={1}>
+                {person.name}
+              </TextScramble>
             </Heading>
             <Text
               className={styles.textAlign}

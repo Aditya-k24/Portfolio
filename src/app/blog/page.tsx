@@ -1,6 +1,8 @@
 import { Column, Flex, Heading } from "@/once-ui/components";
 import { Mailchimp } from "@/components";
 import { Posts } from "@/components/blog/Posts";
+import { Reveal } from "@/components/ui/reveal";
+import { TextScramble } from "@/components/ui/text-scramble";
 import { baseURL } from "@/app/resources";
 import { blog, person, newsletter } from "@/app/resources/content";
 
@@ -59,11 +61,17 @@ export default function Blog() {
         }}
       />
       <Heading marginBottom="l" variant="display-strong-s">
-        {blog.title}
+        <TextScramble as="span" duration={1}>
+          {blog.title}
+        </TextScramble>
       </Heading>
       <Column fillWidth flex={1}>
-        <Posts range={[1, 3]} thumbnail />
-        <Posts range={[4]} columns="2" />
+        <Reveal>
+          <Posts range={[1, 3]} thumbnail />
+        </Reveal>
+        <Reveal delay={0.1}>
+          <Posts range={[4]} columns="2" />
+        </Reveal>
       </Column>
       {newsletter.display && <Mailchimp newsletter={newsletter} />}
     </Column>

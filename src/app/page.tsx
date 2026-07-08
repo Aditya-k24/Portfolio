@@ -2,6 +2,8 @@ import React from "react";
 
 import { Heading, Flex, Text, Button, Avatar, RevealFx, Arrow, Column } from "@/once-ui/components";
 import { Projects } from "@/components/work/Projects";
+import { LampHero } from "@/components/home/LampHero";
+import { Reveal } from "@/components/ui/reveal";
 import { Analytics } from '@vercel/analytics/next';
 import { baseURL, routes } from "@/app/resources";
 import { home, about, person, newsletter } from "@/app/resources/content";
@@ -63,13 +65,9 @@ export default function Home() {
         }}
       />
       <Analytics />
+      <LampHero name={person.name} headline={home.headline} />
       <Column fillWidth paddingY="l" gap="m">
         <Column maxWidth="s">
-          <RevealFx translateY="4" fillWidth horizontal="start" paddingBottom="m">
-            <Heading wrap="balance" variant="display-strong-l">
-              {home.headline}
-            </Heading>
-          </RevealFx>
           <RevealFx translateY="8" delay={0.2} fillWidth horizontal="start" paddingBottom="m">
             <Text wrap="balance" onBackground="neutral-weak" variant="heading-default-xl">
               {home.subline}
@@ -102,19 +100,23 @@ export default function Home() {
         <Projects range={[1, 1]} />
       </RevealFx>
       {routes["/blog"] && (
-        <Flex fillWidth gap="24" mobileDirection="column">
-          <Flex flex={1} paddingLeft="l">
-            <Heading as="h2" variant="display-strong-xs" wrap="balance">
-              Glimpse of my Projects
-            </Heading>
-          </Flex>
-          <Flex flex={3} paddingX="20">
-            <Posts range={[1, 2]} columns="2" />
+        <Reveal>
+          <Flex fillWidth gap="24" mobileDirection="column">
+            <Flex flex={1} paddingLeft="l">
+              <Heading as="h2" variant="display-strong-xs" wrap="balance">
+                Glimpse of my Projects
+              </Heading>
+            </Flex>
+            <Flex flex={3} paddingX="20">
+              <Posts range={[1, 2]} columns="2" />
 
+            </Flex>
           </Flex>
-        </Flex>
+        </Reveal>
       )}
-      <Projects range={[2]} />
+      <Reveal>
+        <Projects range={[2]} />
+      </Reveal>
       {newsletter.display && <Mailchimp newsletter={newsletter} />}
     </Column>
   );

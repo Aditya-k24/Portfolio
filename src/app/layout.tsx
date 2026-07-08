@@ -1,12 +1,13 @@
 import "@/once-ui/styles/index.scss";
 import "@/once-ui/tokens/index.scss";
+import "@/app/tailwind.css";
 
 import classNames from "classnames";
 
 import { Footer, Header, RouteGuard } from "@/components";
 import { baseURL, effects, style } from "@/app/resources";
 
-import { Inter } from "next/font/google";
+import { Space_Grotesk } from "next/font/google";
 import { Source_Code_Pro } from "next/font/google";
 
 import { person, home } from "@/app/resources/content";
@@ -39,7 +40,7 @@ export async function generateMetadata() {
   };
 }
 
-const primary = Inter({
+const primary = Space_Grotesk({
   variable: "--font-primary",
   subsets: ["latin"],
   display: "swap",
