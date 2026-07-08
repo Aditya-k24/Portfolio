@@ -12,7 +12,7 @@ type LampHeroProps = {
 
 export function LampHero({ name, headline }: LampHeroProps) {
   return (
-    <LampContainer className="min-h-[44rem]">
+    <LampContainer className="min-h-[38rem]">
       <TextScramble
         as="span"
         duration={1.2}
