@@ -1,6 +1,6 @@
 import React from "react";
 
-import { Heading, Flex, Text, Button, Avatar, RevealFx, Column, SmartLink } from "@/once-ui/components";
+import { Heading, Flex, Text, Button, Avatar, RevealFx, Arrow, Column } from "@/once-ui/components";
 import { Projects } from "@/components/work/Projects";
 import { Analytics } from '@vercel/analytics/next';
 import { baseURL, routes } from "@/app/resources";
@@ -99,33 +99,22 @@ export default function Home() {
         </Column>
       </Column>
       <RevealFx translateY="16" delay={0.6}>
-        <Column fillWidth gap="m">
-          <Flex fillWidth horizontal="space-between" vertical="end">
-            <Heading as="h2" variant="display-strong-xs" wrap="balance">
-              Work
-            </Heading>
-            <SmartLink suffixIcon="arrowRight" href="/work">
-              <Text variant="body-default-s">View all work</Text>
-            </SmartLink>
-          </Flex>
-          <Projects range={[1, 2]} />
-        </Column>
+        <Projects range={[1, 1]} />
       </RevealFx>
       {routes["/blog"] && (
-        <RevealFx translateY="16" delay={0.6}>
-          <Column fillWidth gap="m">
-            <Flex fillWidth horizontal="space-between" vertical="end">
-              <Heading as="h2" variant="display-strong-xs" wrap="balance">
-                Blog
-              </Heading>
-              <SmartLink suffixIcon="arrowRight" href="/blog">
-                <Text variant="body-default-s">View all posts</Text>
-              </SmartLink>
-            </Flex>
+        <Flex fillWidth gap="24" mobileDirection="column">
+          <Flex flex={1} paddingLeft="l">
+            <Heading as="h2" variant="display-strong-xs" wrap="balance">
+              Glimpse of my Projects
+            </Heading>
+          </Flex>
+          <Flex flex={3} paddingX="20">
             <Posts range={[1, 2]} columns="2" />
-          </Column>
-        </RevealFx>
+
+          </Flex>
+        </Flex>
       )}
+      <Projects range={[2]} />
       {newsletter.display && <Mailchimp newsletter={newsletter} />}
     </Column>
   );
