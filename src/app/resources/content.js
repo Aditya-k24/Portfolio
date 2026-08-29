@@ -7,7 +7,7 @@ const person = {
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Graduate Research Assistant & Product Engineer",
+  role: "Research Software Engineer",
   avatar: "/images/avatar.jpg",
   location: "America/New_York",
   languages: ["English", "Hindi", "Kannada", "Marathi", "Gujarati"], // optional: Leave the array empty if you don't want to display languages
@@ -33,7 +33,7 @@ const social = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/in/aditya-kulkarni-355b81217/",
+    link: "https://www.linkedin.com/in/adityakulkarni244/",
   },
   {
     name: "Email",
@@ -46,12 +46,12 @@ const home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Graduate Research Assistant & Product Engineer</>,
+  headline: <>Research Software Engineer</>,
   subline: (
     <>
-      I'm Aditya, a Graduate Research Assistant at NC State and Product Engineer Intern at Isomer AI,
-      building production AI systems — multi-model LLM pipelines, Temporal.io orchestration, and
-      cloud-native platforms across 3 LLM providers.
+      I'm Aditya, a Research Software Engineer at NC State University, building production AI systems —
+      multi-model LLM pipelines, Temporal.io orchestration, and cloud-native platforms. Previously a
+      Product Engineer at Isomer AI, shipping a per-tenant insurance AI platform across 3 LLM providers.
     </>
   ),
 };
@@ -75,10 +75,10 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Aditya is a Graduate Research Assistant at NC State and Product Engineer Intern at Isomer AI,
-        building Temporal.io workflow orchestration, multi-model AI agent tooling (Claude, GPT-4o, Gemini),
-        real-time event pipelines, and document processing systems in production. He also maintains a
-        cloud-based genomic data platform serving 100+ researchers worldwide on Google Cloud Run.
+        Aditya is a Research Software Engineer at NC State University, maintaining a cloud-based genomic
+        data platform serving 100+ researchers worldwide on Google Cloud Run. Previously a Product Engineer
+        at Isomer AI, he built Temporal.io workflow orchestration, multi-model AI agent tooling (Claude,
+        GPT-4o, Gemini), real-time event pipelines, and document processing systems running in production.
         Driven by building systems that work at scale, he brings production AI engineering, distributed
         systems, and full-stack depth to every project.
       </>
@@ -91,7 +91,7 @@ const about = {
       {
         "company": "NC State University",
         "timeframe": "Apr 2025 – Present",
-        "role": "Graduate Research Assistant",
+        "role": "Research Software Engineer",
         "achievements": [
           <>
             Designed a cloud-based genomic data platform with JBrowse 2, enabling interactive exploration of strawberry and grape datasets (500GB) for 100+ researchers worldwide, deployed on Google Cloud Run.
@@ -111,8 +111,8 @@ const about = {
       },
       {
         "company": "Isomer AI",
-        "timeframe": "May 2025 – Present",
-        "role": "Product Engineer Intern",
+        "timeframe": "May 2025 – May 2026",
+        "role": "Product Engineer",
         "achievements": [
           <>
             Developed 10+ backend features for an AI-powered claims automation platform — Temporal.io workflow orchestration, role-based access control, real-time event pipelines (Pusher), and document processing (PDF generation, Microsoft Graph API email parsing, S3).
@@ -244,9 +244,27 @@ const about = {
           </>
         ),
       },
+      {
+        title: "Mobile",
+        description: (
+          <>
+            - <b>Android</b> (Kotlin, Jetpack Compose, MVVM) — sole developer on Skedaddle.  <br/>
+            - <b>React Native</b>; shipped hackathon apps across Android and cross-platform.  <br/>
+            - <b>Angular</b> across several apps.
+          </>
+        ),
+      },
+      {
+        title: "AI-Native Development",
+        description: (
+          <>
+            - <b>Claude Code</b> and <b>Cursor</b> — used daily for planning, implementation, testing, and code review across personal and professional projects.
+          </>
+        ),
+      },
     ],
-    
-    
+
+
   },
 };
 
