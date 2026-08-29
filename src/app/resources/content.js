@@ -7,7 +7,7 @@ const person = {
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Graduate Research Assistant & Product Engineer",
+  role: "AI Software Developer",
   avatar: "/images/avatar.jpg",
   location: "America/New_York",
   languages: ["English", "Hindi", "Kannada", "Marathi", "Gujarati"], // optional: Leave the array empty if you don't want to display languages
@@ -46,7 +46,7 @@ const home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Graduate Research Assistant & Product Engineer</>,
+  headline: <>AI Software Developer</>,
   subline: (
     <>
       I'm Aditya, a Graduate Research Assistant at NC State and Product Engineer Intern at Isomer AI,
